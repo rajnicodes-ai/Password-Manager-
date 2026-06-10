@@ -1,0 +1,20 @@
+# Build folders
+build/
+**/build/
+build-*/
+cmake-build-*/
+
+# Qt Creator user files
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
